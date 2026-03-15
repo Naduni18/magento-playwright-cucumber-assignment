@@ -1,5 +1,6 @@
 import { expect, Locator, Page } from "@playwright/test";
 
+//this is a comment
 export class BasePage {
   constructor(protected page: Page) {}
 
